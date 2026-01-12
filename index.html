@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delivery Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+
+  <header>
+    <nav class="bg-white shadow-sm">
+      <div class="max-w-[1120px] mx-auto px-4 flex justify-between items-center h-16">
+
+        <div class="flex-1">
+          <a class="text-2xl font-bold text-orange-600">Delivery</a>
+        </div>
+
+        
+        <div class="hidden md:flex gap-8 font-medium text-gray-700">
+          <a class="hover:text-orange-600 cursor-pointer">Home</a>
+          <a class="hover:text-orange-600 cursor-pointer">About</a>
+          <a class="hover:text-orange-600 cursor-pointer">Menu</a>
+          <a class="hover:text-orange-600 cursor-pointer">Contact</a>
+        </div>
+
+        
+        <div class="md:hidden">
+          <div class="dropdown dropdown-end">
+            <label tabindex="0" class="btn btn-ghost btn-circle cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-gray-700" fill="none"
+                viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </label>
+            <ul tabindex="0"
+              class="menu menu-sm dropdown-content mt-3 p-2 shadow bg-white rounded-box w-40">
+              <li><a class="hover:text-orange-600">Home</a></li>
+              <li><a class="hover:text-orange-600">About</a></li>
+              <li><a class="hover:text-orange-600">Menu</a></li>
+              <li><a class="hover:text-orange-600">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  
+  <section class="bg-gray-50">
+    <div class="max-w-[1120px] mx-auto px-4 py-20 flex flex-col md:flex-row items-center gap-10">
+      
+      
+      <div class="flex-1 text-center md:text-left">
+        <h1 class="text-5xl md:text-6xl font-bold text-gray-900">
+          Fast Food <br>
+          <span class="text-orange-600">Delivery</span>
+        </h1>
+        <p class="mt-4 text-gray-600 text-lg">
+          Order food anytime and get it delivered in minutes.
+        </p>
+        <button class="mt-6 px-6 py-3 bg-orange-600 text-white font-medium rounded-lg hover:bg-orange-500 transition">
+          Order Now
+        </button>
+      </div>
+
+
+      <div class="flex-1">
+      <img src="./images/2c4b50ba-2cd8-448a-a23c-93d674d13ff7_removalai_preview.png" alt="">
+      </div>
+
+    </div>
+  </section>
+
+  
+  <section class="max-w-[1120px] mx-auto px-4 py-20">
+    <h2 class="text-3xl font-bold text-center text-gray-900">Our Services</h2>
+    <div class="w-20 h-1 bg-orange-600 mx-auto mt-2 mb-10 rounded"></div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <div class="text-orange-600 mb-4 text-3xl">
+          <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h18v18H3V3z" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg">Fast Delivery</h3>
+        <p class="text-gray-500 mt-2">Quick and safe delivery</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <div class="text-orange-600 mb-4 text-3xl">
+          <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg">Fresh Food</h3>
+        <p class="text-gray-500 mt-2">Always fresh meals</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow text-center">
+        <div class="text-orange-600 mb-4 text-3xl">
+          <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg">Best Quality</h3>
+        <p class="text-gray-500 mt-2">Top quality food</p>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="bg-gray-900 text-white py-6 text-center">
+    © 2026 Delivery Website
+  </footer>
+
+</body>
+</html>
